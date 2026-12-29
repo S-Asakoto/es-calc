@@ -26,29 +26,31 @@
         <div class="card">
             <h4 class="card-header" data-translate="INPUT">輸入資料</h4>
             <div class="card-body">
+                <p class="hint" data-translate="INPUT_HINT"></p>
                 <div class="blocks">
                     <div class="setting-block" id="event_type">
                         <div class="card-body collapse" id="event_type_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="event_type_label" aria-describedby="event_type_hint">
                                     <option value="0" data-translate="NEW_SONG_EVENT">新團曲活動／混搭活動</option>
                                     <option value="1" data-translate="TOUR_EVENT">公演活動</option>
                                     <option value="2" data-translate="SS_FINALS_EVENT">SS決勝戰</option>
                                     <option value="3" data-translate="NEW_SONG_CLIMAX_EVENT">新團曲活動</option>
                                 </select>
+                                <small class="form-text text-muted" id="event_type_hint" data-translate="EVENT_TYPE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#event_type_input">
-                            <span class="title" data-translate="EVENT_TYPE">活動種類</span>
+                            <span class="title" id="event_type_label" data-translate="EVENT_TYPE">活動種類</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="login_bonus">
                         <div class="card-body collapse" id="login_bonus_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="login_bonus_label" aria-describedby="login_bonus_hint">
                                     <option value="0" data-translate="BONUS_ORDINARY">否</option>
                                     <!--<option value="1" data-translate="BONUS_EXTRA">是</option>-->
                                     <option value="2" data-translate="BONUS_EXTRA">是</option>
@@ -56,110 +58,118 @@
                                     <option value="3" data-translate="BONUS_500">是</option>
                                     <option value="4" data-translate="BONUS_PROSEKA">是</option>
                                 </select>
+                                <small class="form-text text-muted" id="login_bonus_hint" data-translate="LOGIN_BONUS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#login_bonus_input">
-                            <span class="title" data-translate="LOGIN_BONUS_MODE">登入獎勵模式</span>
+                            <span class="title" id="login_bonus_label" data-translate="LOGIN_BONUS_MODE">登入獎勵模式</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_time">
                         <div class="card-body collapse" id="now_time_input">
                             <div class="form-group">
-                                <input required class="form-control" pattern="\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}[+\-]\d{4}">
+                                <input required class="form-control" aria-labelledby="now_time_label" aria-describedby="now_time_hint" pattern="\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}[+\-]\d{4}">
+                                <small class="form-text text-muted" id="now_time_hint" data-translate="NOW_TIME_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_time_input">
-                            <span class="title" data-translate="NOW_TIME">現在時間</span>
+                            <span class="title" id="now_time_label" data-translate="NOW_TIME">現在時間</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="end_time">
                         <div class="card-body collapse" id="end_time_input">
                             <div class="form-group">
-                                <input required class="form-control" pattern="\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}[+\-]\d{4}">
+                                <input required class="form-control" aria-labelledby="end_time_label" aria-describedby="end_time_hint" pattern="\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}[+\-]\d{4}">
+                                <small class="form-text text-muted" id="end_time_hint" data-translate="END_TIME_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#end_time_input">
-                            <span class="title" data-translate="END_TIME">結束時間</span>
+                            <span class="title" id="end_time_label" data-translate="END_TIME">結束時間</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_score">
                         <div class="card-body collapse" id="now_score_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="2147480000" class="form-control">
+                                <input required type="number" min="0" max="2147480000" class="form-control" aria-labelledby="now_score_label" aria-describedby="now_score_hint">
+                                <small class="form-text text-muted" id="now_score_hint" data-translate="NOW_SCORE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_score_input">
-                            <span class="title" data-translate="NOW_SCORE">現在活動分數</span>
+                            <span class="title" id="now_score_label" data-translate="NOW_SCORE">現在活動分數</span>
                             <span class="value" data-format="{,} pt"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="target_score">
                         <div class="card-body collapse" id="target_score_input">
                             <div class="form-group">
-                                <input required type="number" min="10000" max="2147480000" class="form-control">
+                                <input required type="number" min="10000" max="2147480000" class="form-control" aria-labelledby="target_score_label" aria-describedby="target_score_hint">
+                                <small class="form-text text-muted" id="target_score_hint" data-translate="TARGET_SCORE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#target_score_input">
-                            <span class="title" data-translate="TARGET_SCORE">目標活動分數</span>
+                            <span class="title" id="target_score_label" data-translate="TARGET_SCORE">目標活動分數</span>
                             <span class="value" data-format="{,} pt"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="normal_score">
                         <div class="card-body collapse" id="normal_score_input">
                             <div class="form-group">
-                                <input required type="number" min="1" max="5500000" class="form-control">
+                                <input required type="number" min="1" max="5500000" class="form-control" aria-labelledby="normal_score_label" aria-describedby="normal_score_hint">
+                                <small class="form-text text-muted" id="normal_score_hint" data-translate="NORMAL_SCORE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#normal_score_input">
-                            <span class="title" data-translate="NORMAL_SCORE">普通曲分數</span>
+                            <span class="title" id="normal_score_label" data-translate="NORMAL_SCORE">普通曲分數</span>
                             <span class="value" data-format="{,}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="fever_score">
                         <div class="card-body collapse" id="fever_score_input">
                             <div class="form-group">
-                                <input required type="number" min="1" max="5500000" class="form-control">
+                                <input required type="number" min="1" max="5500000" class="form-control" aria-labelledby="fever_score_label" aria-describedby="fever_score_hint">
+                                <small class="form-text text-muted" id="fever_score_hint" data-translate="FEVER_SCORE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#fever_score_input">
-                            <span class="title" data-translate="4_SCORE">活動曲分數</span>
+                            <span class="title" id="fever_score_label" data-translate="4_SCORE">活動曲分數</span>
                             <span class="value" data-format="{,}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="special_score">
                         <div class="card-body collapse" id="special_score_input">
                             <div class="form-group">
-                                <input required type="number" min="1" max="5500000" class="form-control">
+                                <input required type="number" min="1" max="5500000" class="form-control" aria-labelledby="special_score_label" aria-describedby="special_score_hint">
+                                <small class="form-text text-muted" id="special_score_hint" data-translate="SPECIAL_SCORE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#special_score_input">
-                            <span class="title" data-translate="SPECIAL_SCORE">活動曲分數</span>
+                            <span class="title" id="special_score_label" data-translate="SPECIAL_SCORE">活動曲分數</span>
                             <span class="value" data-format="{,}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="use_bp_1">
                         <div class="card-body collapse" id="use_bp_1_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="use_bp_1_label" aria-describedby="use_bp_1_hint">
                                     <option value="1">1 BP</option>
                                     <option value="2">2 BP</option>
                                     <option value="3">3 BP</option>
@@ -167,242 +177,260 @@
                                     <option value="10">10 BP</option>
                                     <option value="30" data-translate="30BP">30 BP (Overseas)</option>
                                 </select>
+                                <small class="form-text text-muted" id="use_bp_1_hint" data-translate="USE_BP_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#use_bp_1_input">
-                            <span class="title" data-translate="USE_BP_1">使用BP</span>
+                            <span class="title" id="use_bp_1_label" data-translate="USE_BP_1">使用BP</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="use_bp_2">
                         <div class="card-body collapse" id="use_bp_2_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="use_bp_2_label" aria-describedby="use_bp_2_hint">
                                     <option value="3">3 BP</option>
                                     <option value="6">6 BP</option>
                                     <option value="10">10 BP</option>
                                     <option value="30" data-translate="30BP">30 BP (Overseas)</option>
                                 </select>
+                                <small class="form-text text-muted" id="use_bp_2_hint" data-translate="USE_BP_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#use_bp_2_input">
-                            <span class="title" data-translate="USE_BP_2">使用BP (第4首)</span>
+                            <span class="title" id="use_bp_2_label" data-translate="USE_BP_2">使用BP (第4首)</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="use_pass">
                         <div class="card-body collapse" id="use_pass_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="use_pass_label" aria-describedby="use_pass_hint">
                                     <option value="100">100</option>
                                     <option value="500">500</option>
                                     <option value="1000">1,000</option>
                                     <option value="2000">2,000</option>
                                 </select>
+                                <small class="form-text text-muted" id="use_pass_hint" data-translate="USE_PASS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#use_pass_input">
-                            <span class="title" data-translate="USE_PASS">使用挑戰券</span>
+                            <span class="title" id="use_pass_label" data-translate="USE_PASS">使用挑戰券</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="fever">
                         <div class="card-body collapse" id="fever_input">
                             <div class="form-group">
-                                <input required type="number" min="60" max="110" class="form-control">
+                                <input required type="number" min="60" max="110" class="form-control" aria-labelledby="fever_label" aria-describedby="fever_hint">
+                                <small class="form-text text-muted" id="fever_hint" data-translate="FEVER_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#fever_input">
-                            <span class="title" data-translate="FEVER_BONUS">FEVER加成</span>
+                            <span class="title" id="fever_label" data-translate="FEVER_BONUS">FEVER加成</span>
                             <span class="value" data-format="{,0} %"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="bonus">
                         <div class="card-body collapse" id="bonus_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="475" class="form-control">
+                                <input required type="number" min="0" max="475" class="form-control" aria-labelledby="bonus_label" aria-describedby="bonus_hint">
+                                <small class="form-text text-muted" id="bonus_hint" data-translate="BONUS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#bonus_input">
-                            <span class="title" data-translate="BONUS_R">特效加成</span>
+                            <span class="title" id="bonus_label" data-translate="BONUS_R">特效加成</span>
                             <span class="value" data-format="{,0} %"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="bonus_4">
                         <div class="card-body collapse" id="bonus_4_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="475" class="form-control">
+                                <input required type="number" min="0" max="475" class="form-control" aria-labelledby="bonus_4_label" aria-describedby="bonus_4_hint">
+                                <small class="form-text text-muted" id="bonus_4_hint" data-translate="BONUS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#bonus_4_input">
-                            <span class="title" data-translate="BONUS_4">特效加成</span>
+                            <span class="title" id="bonus_4_label" data-translate="BONUS_4">特效加成</span>
                             <span class="value" data-format="{,0} %"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="bonus_e">
                         <div class="card-body collapse" id="bonus_e_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="475" class="form-control">
+                                <input required type="number" min="0" max="475" class="form-control" aria-labelledby="bonus_e_label" aria-describedby="bonus_e_hint">
+                                <small class="form-text text-muted" id="bonus_e_hint" data-translate="BONUS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#bonus_e_input">
-                            <span class="title" data-translate="BONUS_E">特效加成</span>
+                            <span class="title" id="bonus_e_label" data-translate="BONUS_E">特效加成</span>
                             <span class="value" data-format="{,0} %"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_whistles">
                         <div class="card-body collapse" id="now_whistles_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="999" class="form-control">
+                                <input required type="number" min="0" max="999" class="form-control" aria-labelledby="now_whistles_label" aria-describedby="now_whistles_hint">
+                                <small class="form-text text-muted" id="now_whistles_hint" data-translate="ITEM_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_whistles_input">
-                            <span class="title" data-translate="NOW_WHISTLES">現在哨子數</span>
+                            <span class="title" id="now_whistles_label" data-translate="NOW_WHISTLES">現在哨子數</span>
                             <span class="value" data-format="{,0}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_megaphones">
                         <div class="card-body collapse" id="now_megaphones_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="99" class="form-control">
+                                <input required type="number" min="0" max="99" class="form-control" aria-labelledby="now_megaphones_label" aria-describedby="now_megaphones_hint">
+                                <small class="form-text text-muted" id="now_megaphones_hint" data-translate="ITEM_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_megaphones_input">
-                            <span class="title" data-translate="NOW_MEGAPHONES">現在揚聲器數</span>
+                            <span class="title" id="now_megaphones_label" data-translate="NOW_MEGAPHONES">現在揚聲器數</span>
                             <span class="value" data-format="{,0}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_pass">
                         <div class="card-body collapse" id="now_pass_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="1000000" class="form-control">
+                                <input required type="number" min="0" max="1000000" class="form-control" aria-labelledby="now_pass_label" aria-describedby="now_pass_hint">
+                                <small class="form-text text-muted" id="now_pass_hint" data-translate="ITEM_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_pass_input">
-                            <span class="title" data-translate="NOW_PASS">現在挑戰券數</span>
+                            <span class="title" id="now_pass_label" data-translate="NOW_PASS">現在挑戰券數</span>
                             <span class="value" data-format="{,0}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="sleep_time">
                         <div class="card-body collapse" id="sleep_time_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="24" step="0.5" class="form-control">
+                                <input required type="number" min="0" max="24" step="0.5" class="form-control" aria-labelledby="sleep_time_label" aria-describedby="sleep_time_hint">
+                                <small class="form-text text-muted" id="sleep_time_hint" data-translate="SLEEP_TIME_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#sleep_time_input">
-                            <span class="title" data-translate="SLEEP_TIME">睡眠時間</span>
+                            <span class="title" id="sleep_time_label" data-translate="SLEEP_TIME">睡眠時間</span>
                             <span class="value" data-format="translate:HOURS"></span>
                         </h6>
                     </div>
                 </div>
                 <div class="form-group"></div>
                 <div class="form-group">
-                    <input type="checkbox" id="details">
+                    <input type="checkbox" id="details" aria-describedby="details_hint">
                     <label for="details" data-translate="DETAILS">進階參數</label>
+                    <small class="form-text text-muted" id="details_hint" data-translate="DETAILS_HINT"></small>
                 </div>
                 <div class="blocks" id="detail_data">
                     <div class="setting-block" id="now_bp">
                         <div class="card-body collapse" id="now_bp_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="20" class="form-control">
+                                <input required type="number" min="0" max="20" class="form-control" aria-labelledby="now_bp_label" aria-describedby="now_bp_hint">
+                                <small class="form-text text-muted" id="now_bp_hint" data-translate="NOW_BP_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_bp_input">
-                            <span class="title" data-translate="NOW_BP">現在BP</span>
+                            <span class="title" id="now_bp_label" data-translate="NOW_BP">現在BP</span>
                             <span class="value" data-format="{} BP"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_ticket">
                         <div class="card-body collapse" id="now_ticket_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="24" class="form-control">
+                                <input required type="number" min="0" max="24" class="form-control" aria-labelledby="now_ticket_label" aria-describedby="now_ticket_hint">
+                                <small class="form-text text-muted" id="now_ticket_hint" data-translate="NOW_TICKET_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_ticket_input">
-                            <span class="title" data-translate="NOW_TICKET">現在工作券數</span>
+                            <span class="title" id="now_ticket_label" data-translate="NOW_TICKET">現在工作券數</span>
                             <span class="value" data-format="{}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="now_bells">
                         <div class="card-body collapse" id="now_bells_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="10000" class="form-control">
+                                <input required type="number" min="0" max="10000" class="form-control" aria-labelledby="now_bells_label" aria-describedby="now_bells_hint">
+                                <small class="form-text text-muted" id="now_bells_hint" data-translate="NOW_BELLS_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#now_bells_input">
-                            <span class="title" data-translate="NOW_BELLS">現在搖鈴數</span>
+                            <span class="title" id="now_bells_label" data-translate="NOW_BELLS">現在搖鈴數</span>
                             <span class="value" data-format="{,0}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="use_bp_work">
                         <div class="card-body collapse" id="use_bp_work_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="use_bp_work_label" aria-describedby="use_bp_work_hint">
                                     <option value="0">0 BP</option>
                                     <option value="1">1 BP</option>
                                     <option value="2">2 BP</option>
                                     <option value="3">3 BP</option>
                                 </select>
+                                <small class="form-text text-muted" id="use_bp_work_hint" data-translate="USE_BP_WORK_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#use_bp_work_input">
-                            <span class="title" data-translate="USE_BP_WORK">使用BP</span>
+                            <span class="title" id="use_bp_work_label" data-translate="USE_BP_WORK">使用BP</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="user_rank">
                         <div class="card-body collapse" id="user_rank_input">
                             <div class="form-group">
-                                <input required type="number" min="1" max="1000" class="form-control">
+                                <input required type="number" min="1" max="1000" class="form-control" aria-labelledby="user_rank_label" aria-describedby="user_rank_hint">
+                                <small class="form-text text-muted" id="user_rank_hint" data-translate="USER_RANK_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#user_rank_input">
-                            <span class="title" data-translate="USER_RANK">玩家等級</span>
+                            <span class="title" id="user_rank_label" data-translate="USER_RANK">玩家等級</span>
                             <span class="value" data-format="RANK {}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="remaining_exp">
                         <div class="card-body collapse" id="remaining_exp_input">
                             <div class="form-group">
-                                <input required type="number" min="10" max="102500" step="10" class="form-control">
+                                <input required type="number" min="10" max="102500" step="10" class="form-control" aria-labelledby="remaining_exp_label" aria-describedby="remaining_exp_hint">
+                                <small class="form-text text-muted" id="remaining_exp_hint" data-translate="REMAINING_EXP_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#remaining_exp_input">
-                            <span class="title" data-translate="REMAINING_EXP">尚餘經驗值</span>
+                            <span class="title" id="remaining_exp_label" data-translate="REMAINING_EXP">尚餘經驗值</span>
                             <span class="value" data-format="{,0} EXP"></span>
                         </h6>
                     </div>
@@ -453,7 +481,7 @@
                     <div class="setting-block" id="business_level">
                         <div class="card-body collapse" id="business_level_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="business_level_label" aria-describedby="business_level_hint">
                                     <option value="1" data-translate="BUSINESS_1">1</option>
                                     <option value="2" data-translate="BUSINESS_2">2</option>
                                     <option value="3" data-translate="BUSINESS_3">3</option>
@@ -470,19 +498,20 @@
                                     <option value="14" data-translate="BUSINESS_14">14</option>
                                     <option value="15" data-translate="BUSINESS_15">15</option>
                                 </select>
+                                <small class="form-text text-muted" id="business_level_hint" data-translate="BUSINESS_LEVEL_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#business_level_input">
-                            <span class="title" data-translate="BUSINESS_LEVEL">事業部等級 (銷售部)</span>
+                            <span class="title" id="business_level_label" data-translate="BUSINESS_LEVEL">事業部等級 (銷售部)</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="marketing_level">
                         <div class="card-body collapse" id="marketing_level_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="marketing_level_label" aria-describedby="marketing_level_hint">
                                     <option value="1" data-translate="MARKETING_1">1</option>
                                     <option value="2" data-translate="MARKETING_2">2</option>
                                     <option value="3" data-translate="MARKETING_3">3</option>
@@ -499,28 +528,30 @@
                                     <option value="14" data-translate="MARKETING_14">14</option>
                                     <option value="15" data-translate="MARKETING_15">15</option>
                                 </select>
+                                <small class="form-text text-muted" id="marketing_level_hint" data-translate="MARKETING_LEVEL_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#marketing_level_input">
-                            <span class="title" data-translate="MARKETING_LEVEL">事業部等級 (市場部)</span>
+                            <span class="title" id="marketing_level_label" data-translate="MARKETING_LEVEL">事業部等級 (市場部)</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="is_event_work">
                         <div class="card-body collapse" id="is_event_work_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="is_event_work_label" aria-describedby="is_event_work_hint">
                                     <option value="0" data-translate="NO">否</option>
                                     <option value="1" data-translate="YES">是</option>
                                 </select>
+                                <small class="form-text text-muted" id="is_event_work_hint" data-translate="IS_EVENT_WORK_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#is_event_work_input">
-                            <span class="title" data-translate="IS_EVENT_WORK">是否活動工作</span>
+                            <span class="title" id="is_event_work_label" data-translate="IS_EVENT_WORK">是否活動工作</span>
                             <span class="value"></span>
                         </h6>
                     </div>
@@ -596,33 +627,35 @@
                     <div class="setting-block" id="bonus_composition">
                         <div class="card-body collapse" id="bonus_composition_input">
                             <div class="form-group">
-                                <input required class="form-control" pattern="\d{3}(\D\d{3})?">
+                                <input required class="form-control" aria-labelledby="bonus_composition_label" aria-describedby="bonus_composition_hint" pattern="\d{3}(\D\d{3})?">
+                                <small class="form-text text-muted" id="bonus_composition_hint" data-translate="BONUS_COMPOSITION_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#bonus_composition_input">
-                            <span class="title" data-translate="BONUS_COMPOSITION">加成構成</span>
+                            <span class="title" id="bonus_composition_label" data-translate="BONUS_COMPOSITION">加成構成</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="scout_coin">
                         <div class="card-body collapse" id="scout_coin_input">
                             <div class="form-group">
-                                <input required type="number" min="0" max="114514" class="form-control">
+                                <input required type="number" min="0" max="114514" class="form-control" aria-labelledby="scout_coin_label" aria-describedby="scout_coin_hint">
+                                <small class="form-text text-muted" id="scout_coin_hint" data-translate="SCOUT_COIN_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#scout_coin_input">
-                            <span class="title" data-translate="SCOUT_COINS">持有招募幣個數</span>
+                            <span class="title" id="scout_coin_label" data-translate="SCOUT_COINS">持有招募幣個數</span>
                             <span class="value" data-format="{,0}"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="percentile">
                         <div class="card-body collapse" id="percentile_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="percentile_label" aria-describedby="percentile_hint">
                                     <option value="-1" data-translate="DONT_CALCULATE">不作計算</option>
                                     <option value="0" data-translate="LIMIT">天井</option>
                                     <option value="1">99.9%</option>
@@ -637,28 +670,30 @@
                                     <option value="10">1%</option>
                                     <option value="11">0.1%</option>
                                 </select>
+                                <small class="form-text text-muted" id="percentile_hint" data-translate="PERCENTILE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#percentile_input">
-                            <span class="title" data-translate="GACHA_PERCENTILE">所需卡池抽數百分位</span>
+                            <span class="title" id="percentile_label" data-translate="GACHA_PERCENTILE">所需卡池抽數百分位</span>
                             <span class="value"></span>
                         </h6>
                     </div>
                     <div class="setting-block" id="is_solo_live">
                         <div class="card-body collapse" id="is_solo_live_input">
                             <div class="form-group">
-                                <select required class="form-control">
+                                <select required class="form-control" aria-labelledby="is_solo_live_label" aria-describedby="is_solo_live_hint">
                                     <option value="0" data-translate="NO">否</option>
                                     <option value="1" data-translate="YES">是</option>
                                 </select>
+                                <small class="form-text text-muted" id="is_solo_live_hint" data-translate="IS_SOLO_LIVE_HINT"></small>
                             </div>
                             <button type="button" class="btn btn-secondary confirm" data-translate="CONFIRM">確定</button>
                             <button type="button" class="btn btn-secondary reset" data-translate="RESET">重設</button>
                         </div>
                         <h6 class="card-header" data-toggle="collapse" data-target="#is_solo_live_input">
-                            <span class="title" data-translate="IS_SOLO_LIVE">是否計算個人演唱會</span>
+                            <span class="title" id="is_solo_live_label" data-translate="IS_SOLO_LIVE">是否計算個人演唱會</span>
                             <span class="value"></span>
                         </h6>
                     </div>
