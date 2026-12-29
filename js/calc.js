@@ -1120,7 +1120,9 @@ function initMusic() {
     
     bindController($("#event_type")[0], "0", function() {
         const isClimax = $("#event_type")[0].value == "3";
-        if ($("#event_type")[0].value == "0" || isClimax) {
+        const isSongEvent = $("#event_type")[0].value == "0" || isClimax;
+        $("#bonus .title").text((isSongEvent ? "BONUS_R" : "BONUS_1_3").translate());
+        if (isSongEvent) {
             $("#use_bp_2, #fever, #fever_score, #bonus_4").hide();
             $("#use_pass, #now_pass, #special_score, #bonus_e").show();
             checkParamOptions();
